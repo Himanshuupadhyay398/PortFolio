@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Himanshu Upadhyay — Java Full Stack Developer portfolio showcasing projects, skills, and contact information.">
+    <title>Himanshu Upadhyay | Java Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ===== SCROLL TO TOP BUTTON ===== -->
+    <button id="scrollTopBtn" title="Back to top" aria-label="Scroll to top">
+        <i class='bx bx-up-arrow-alt'></i>
+    </button>
+
+    <!-- ===== TOAST NOTIFICATION ===== -->
+    <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+    <!-- ===== HEADER / NAV ===== -->
+    <header class="header" id="header">
+        <a href="#home" class="logo">
+            <span class="logo-bracket">&lt;</span>HU<span class="logo-bracket">/&gt;</span>
+        </a>
+        <nav class="navbar" id="navbar">
+            <a href="#home"    data-section="home"    class="nav-link active">Home</a>
+            <a href="#about"   data-section="about"   class="nav-link">About</a>
+            <a href="#skills"  data-section="skills"  class="nav-link">Skills</a>
+            <a href="#projects" data-section="projects" class="nav-link">Projects</a>
+            <a href="#contact" data-section="contact"  class="nav-link">Contact</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="home" id="home">
+        <!-- Floating particles background -->
+        <div class="particles" aria-hidden="true">
+            <div class="particle p1"></div><div class="particle p2"></div>
+            <div class="particle p3"></div><div class="particle p4"></div>
+            <div class="particle p5"></div><div class="particle p6"></div>
+        </div>
+
+        <div class="home-content">
+            <p class="home-greeting">👋 Welcome, I'm</p>
+            <h1 class="home-name">Himanshu Upadhyay</h1>
+            <h3 class="home-role">
+                I'm a <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+            </h3>
+            <p class="home-desc">Java Full Stack Developer focused on building scalable backend systems
+                and clean, responsive frontends — turning ideas into production-ready solutions.</p>
+
+            <div class="home-sci">
+                <a href="#" id="hero-instagram" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                <a href="#" id="hero-linkedin"  aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="#" id="hero-github"    aria-label="GitHub"><i class='bx bxl-github'></i></a>
+            </div>
+
+            <div class="home-cta">
+                <a href="#projects" class="btn-box btn-primary">View Projects <i class='bx bx-right-arrow-alt'></i></a>
+                <a href="#contact"  class="btn-box btn-outline">Hire Me</a>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <div class="img-ring" aria-hidden="true"></div>
+            <img src="dp.jpeg" alt="Himanshu Upadhyay — Profile Picture">
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about reveal-section" id="about">
+        <div class="about-img reveal-left">
+            <img src="dp.jpeg" alt="Himanshu Upadhyay">
+        </div>
+        <div class="about-text reveal-right">
+            <h2>About <span>Me</span></h2>
+            <p>Java Full Stack Developer with hands-on experience building scalable backend systems and intuitive
+                frontends. Specialized in Java, Spring Boot, and React — with a strong focus on RESTful API design,
+                system architecture, and performance optimization.</p>
+            <p>I enjoy solving real-world problems through clean code and thoughtful engineering. Always learning,
+                always building.</p>
+
+            <!-- Stats row -->
+            <div class="about-stats">
+                <div class="stat-item">
+                    <span class="stat-num" data-target="3">0</span><span class="stat-suffix">+</span>
+                    <p>Projects</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" data-target="10">0</span><span class="stat-suffix">+</span>
+                    <p>Technologies</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" data-target="1">0</span><span class="stat-suffix">+</span>
+                    <p>Year Experience</p>
+                </div>
+            </div>
+
+            <div class="about-btns">
+                <a href="#contact" class="btn-box btn-primary">Get In Touch <i class='bx bx-right-arrow-alt'></i></a>
+                <a href="#" class="btn-box btn-outline" id="download-cv">
+                    <i class='bx bx-download'></i> Download CV
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <h1 class="subtitle reveal-section" id="skills">My <span>Skills</span></h1>
+    <section class="skills-section reveal-section">
+
+        <!-- Backend -->
+        <div class="skills-group reveal-up" style="--delay:0.1s">
+            <h2 class="skills-group-title"><i class='bx bx-server'></i> Backend</h2>
+            <div class="skills-grid">
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bxl-java' style="color:#007396"></i><span>Java</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-leaf' style="color:#6db33f"></i><span>Spring Boot</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-transfer-alt' style="color:#0ef"></i><span>REST APIs</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-shield-alt-2' style="color:#f0a500"></i><span>Spring Security</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-data' style="color:#ff6b6b"></i><span>Spring Data JPA</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-code-block' style="color:#a78bfa"></i><span>Microservices</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skills-group reveal-up" style="--delay:0.2s">
+            <h2 class="skills-group-title"><i class='bx bx-palette'></i> Frontend</h2>
+            <div class="skills-grid">
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bxl-html5' style="color:#e34f26"></i><span>HTML5</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bxl-css3' style="color:#1572b6"></i><span>CSS3</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bxl-javascript' style="color:#f7df1e"></i><span>JavaScript</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bxl-react' style="color:#61dafb"></i><span>React</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bxl-bootstrap' style="color:#7952b3"></i><span>Bootstrap</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-wind' style="color:#38bdf8"></i><span>Tailwind CSS</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Database -->
+        <div class="skills-group reveal-up" style="--delay:0.3s">
+            <h2 class="skills-group-title"><i class='bx bx-cylinder'></i> Database</h2>
+            <div class="skills-grid">
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bxs-data' style="color:#4479a1"></i><span>MySQL</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-network-chart' style="color:#47a248"></i><span>MongoDB</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-table' style="color:#336791"></i><span>PostgreSQL</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-memory-card' style="color:#dc382d"></i><span>Redis</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tools & DevOps -->
+        <div class="skills-group reveal-up" style="--delay:0.4s">
+            <h2 class="skills-group-title"><i class='bx bx-wrench'></i> Tools &amp; DevOps</h2>
+            <div class="skills-grid">
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bxl-git' style="color:#f05032"></i><span>Git</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bxl-github' style="color:#fff"></i><span>GitHub</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bxl-docker' style="color:#2496ed"></i><span>Docker</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-terminal' style="color:#f59e0b"></i><span>Maven</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-test-tube' style="color:#25c2a0"></i><span>JUnit</span>
+                </div>
+                <div class="skill-box" tabindex="0">
+                    <i class='bx bx-broadcast' style="color:#6366f1"></i><span>Postman</span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <h1 class="subtitle reveal-section" id="projects">My <span>Projects</span></h1>
+    <section class="projects-section">
+
+        <!-- Project 1: Sudoku Solver -->
+        <div class="project-card proj-1 reveal-up" style="--delay:0.1s">
+            <div class="proj-banner banner-blue">
+                <span class="proj-number">01</span>
+                <i class='bx bx-grid-alt proj-icon'></i>
+                <span class="proj-status">Algorithm</span>
+            </div>
+            <div class="proj-body">
+                <h3 class="proj-title">Sudoku Solver</h3>
+                <p class="proj-desc">
+                    Built a backtracking-based Sudoku solver with constraint validation across rows, columns, and
+                    3×3 subgrids — delivering fast, verified solutions for valid puzzle input.
+                </p>
+                <ul class="proj-features">
+                    <li><i class='bx bx-check-circle'></i> Backtracking &amp; recursion engine</li>
+                    <li><i class='bx bx-check-circle'></i> Row / column / subgrid validation</li>
+                    <li><i class='bx bx-check-circle'></i> Optimized constraint propagation</li>
+                </ul>
+                <div class="proj-footer">
+                    <div class="project-tags">
+                        <span>Java</span><span>DSA</span><span>Backtracking</span>
+                    </div>
+                    <div class="proj-actions">
+                        <a href="#" class="proj-btn" title="Live Demo" data-proj="1" data-type="live"><i class='bx bx-link-external'></i></a>
+                        <a href="#" class="proj-btn" title="GitHub"    data-proj="1" data-type="github"><i class='bx bxl-github'></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 2: Headphone Store -->
+        <div class="project-card proj-2 reveal-up" style="--delay:0.25s">
+            <div class="proj-banner banner-purple">
+                <span class="proj-number">02</span>
+                <i class='bx bx-shopping-bag proj-icon'></i>
+                <span class="proj-status">Frontend</span>
+            </div>
+            <div class="proj-body">
+                <h3 class="proj-title">Headphone Store</h3>
+                <p class="proj-desc">
+                    A full-featured responsive e-commerce app with product listing, live filtering, cart drawer,
+                    and smooth state management — designed with a polished modern UI.
+                </p>
+                <ul class="proj-features">
+                    <li><i class='bx bx-check-circle'></i> Dynamic product filtering &amp; search</li>
+                    <li><i class='bx bx-check-circle'></i> Cart drawer with quantity management</li>
+                    <li><i class='bx bx-check-circle'></i> Fully responsive layout</li>
+                </ul>
+                <div class="proj-footer">
+                    <div class="project-tags">
+                        <span>React</span><span>JavaScript</span><span>CSS</span>
+                    </div>
+                    <div class="proj-actions">
+                        <a href="#" class="proj-btn" title="Live Demo" data-proj="2" data-type="live"><i class='bx bx-link-external'></i></a>
+                        <a href="#" class="proj-btn" title="GitHub"    data-proj="2" data-type="github"><i class='bx bxl-github'></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 3: Margin Liquidation System -->
+        <div class="project-card proj-3 reveal-up" style="--delay:0.4s">
+            <div class="proj-banner banner-cyan">
+                <span class="proj-number">03</span>
+                <i class='bx bx-line-chart proj-icon'></i>
+                <span class="proj-status">Backend</span>
+            </div>
+            <div class="proj-body">
+                <h3 class="proj-title">Margin Liquidation System</h3>
+                <p class="proj-desc">
+                    A real-time margin trading simulation engine that monitors positions, computes risk exposure,
+                    and automatically triggers liquidation when thresholds are breached.
+                </p>
+                <ul class="proj-features">
+                    <li><i class='bx bx-check-circle'></i> WebSocket live market data feed</li>
+                    <li><i class='bx bx-check-circle'></i> Risk threshold &amp; auto-liquidation logic</li>
+                    <li><i class='bx bx-check-circle'></i> Spring Boot REST API backend</li>
+                </ul>
+                <div class="proj-footer">
+                    <div class="project-tags">
+                        <span>Java</span><span>Spring Boot</span><span>System Design</span>
+                    </div>
+                    <div class="proj-actions">
+                        <a href="#" class="proj-btn" title="Live Demo" data-proj="3" data-type="live"><i class='bx bx-link-external'></i></a>
+                        <a href="#" class="proj-btn" title="GitHub"    data-proj="3" data-type="github"><i class='bx bxl-github'></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <h1 class="subtitle reveal-section" id="contact">Contact <span>Me</span></h1>
+    <section class="contact-section">
+        <!-- Contact Info Cards -->
+        <div class="contact-info-wrapper reveal-left">
+            <div class="contact-card card-1">
+                <div class="contact-card-icon"><i class='bx bx-phone'></i></div>
+                <div>
+                    <h3>Phone</h3>
+                    <p>+91 93891 14458</p>
+                </div>
+            </div>
+            <div class="contact-card card-2">
+                <div class="contact-card-icon"><i class='bx bx-envelope'></i></div>
+                <div>
+                    <h3>Email</h3>
+                    <p>himanshupadhyay999@gmail.com</p>
+                </div>
+            </div>
+            <div class="contact-card card-3">
+                <div class="contact-card-icon"><i class='bx bx-map'></i></div>
+                <div>
+                    <h3>Location</h3>
+                    <p>India</p>
+                </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="contact-socials">
+                <a href="#" id="contact-instagram" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                <a href="#" id="contact-linkedin"  aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="#" id="contact-github"    aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="#" id="contact-twitter"   aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper reveal-right">
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required autocomplete="name">
+                        <i class='bx bx-user'></i>
+                        <span class="field-error" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required autocomplete="email">
+                        <i class='bx bx-envelope'></i>
+                        <span class="field-error" id="emailError"></span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="subject" placeholder="Subject" autocomplete="off">
+                    <i class='bx bx-notepad'></i>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+                    <i class='bx bx-message-detail'></i>
+                    <span class="field-error" id="msgError"></span>
+                </div>
+                <button type="submit" class="btn-box btn-primary contact-btn" id="submitBtn">
+                    Send Message <i class='bx bx-send'></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>Designed &amp; Built by <span>Himanshu Upadhyay</span> &copy; <span id="year"></span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
